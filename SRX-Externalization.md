@@ -1,4 +1,5 @@
 SRX cofiguration Findings:
+SRX is essentially a motor control that facilitates the driver's actions and commands. If an SRX is changed during the game, it is usually changed through a slow and sluggish Phenoix Software. Externlizing this will allow for a 'clip and go accesiblity', which will index the commands to the new Talon SRX. This could greatly improve our Robot Game.
 There is a chart in this link that will allow us to look through different types of configurations, and libraries.
 https://github.com/CrossTheRoadElec/Phoenix-Documentation/blob/master/Legacy/README.md
 This table has the the library for all commands in relation to the SRX itself.
