@@ -20,3 +20,5 @@ newmotor.configAllSettings(configuration);   //Sets configuration
 NOTE:Per Tim- An Http or Web API, to access these configurations are also present, however no coherent documentation is available.
 
 Looks like you utilize the Pheonix Tuner tool to not only update Firmware, but also configure the SRX and then use relative commands... see https://phoenix-documentation.readthedocs.io/en/latest/ch14_MCSensor.html#software-select-sensor-type
+
+See also https://first.wpi.edu/FRC/roborio/release/docs/java/edu/wpi/first/wpilibj/PWM.html#setPosition(double)
