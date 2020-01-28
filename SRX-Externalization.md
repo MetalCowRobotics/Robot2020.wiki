@@ -22,3 +22,4 @@ NOTE:Per Tim- An Http or Web API, to access these configurations are also presen
 Looks like you utilize the Pheonix Tuner tool to not only update Firmware, but also configure the SRX and then use relative commands... see https://phoenix-documentation.readthedocs.io/en/latest/ch14_MCSensor.html#software-select-sensor-type
 
 See also https://first.wpi.edu/FRC/roborio/release/docs/java/edu/wpi/first/wpilibj/PWM.html#setPosition(double)
+Our next step is to try to figure out the code and input it into Visual Studios. WE need to complete this in a timely manner. 
