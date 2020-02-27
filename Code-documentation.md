@@ -1,6 +1,7 @@
 Plant UML
 
 Static class diagram
+~~~
 @startuml
 ' add a comment
 left to right direction
@@ -106,9 +107,9 @@ class WPILIBNewCommands <<(L,Yellow) External>>
   'vertical
   DriveTrain -[hidden]> RobotDashboard
 @enduml
-
+~~~
 Teleop class structure
-
+~~~
 @startuml
 skinparam shadowing false
 hide empty members
@@ -169,9 +170,9 @@ call(Shooter, Hood)
 call(Shooter, Turret)
 call(Shooter, Vision)
 @enduml
-
+~~~
 Autonomous class structure
-
+~~~
 @startuml
 skinparam shadowing false
 hide empty members
@@ -227,9 +228,9 @@ call(TurnDegrees, DriveTrain)
 call(ShootBall, Shooter)
 call(IntakeDeployRun, Intake)
 @enduml
-
+~~~
 State machine
-
+~~~
 @startuml
 skinparam shadowing false
 title
@@ -267,3 +268,4 @@ end title
     }
 
 @enduml
+~~~
