@@ -276,3 +276,47 @@ end title
 
 @enduml
 ~~~
+State machine take 2
+~~~
+@startuml
+skinparam monochrome true
+'scale 600 width
+!define BL15 \l<b>               </b>
+!define BC15 \n<b>               </b>
+ 
+    state "Shooter Drum" as Shooter {
+        state "maintain shooter drum speed" as Shooting
+        state "stop shooter drum" as Waiting
+        Waiting --> Shooting : prepare\nto shoot BC15
+        Shooting --> Waiting : stop\lshooting BL15
+    }
+    state Magazine {
+        state FillMagazine {
+            state "run magazine" as LoadBall
+            state "stop magazine" as WaitToLoad
+            WaitToLoad --> LoadBall : ball in chute\nAND\nno ball at top
+            LoadBall --> WaitToLoad : no ball\lin chute BL15
+        }
+        state LoadToTop {
+          state "run magazine" as RunToTop
+          state "stop magazine" as WaitToRun
+          RunToTop --> WaitToRun : ball\lat top BL15
+          WaitToRun --> RunToTop : no ball\nat top BC15
+        }
+        state FeedShooter {
+            state "run magazine" as FeedBall
+        }
+        FillMagazine --> LoadToTop : prepare\nto shoot BL15
+        LoadToTop --> FeedShooter : shooting BL15
+        FeedShooter --> LoadToTop : ball shot BC15
+        LoadToTop --> FillMagazine : stop\lshooting BL15
+    }
+    state "Hopper and Agitator" as hopper {
+        state "run hopper and agitator" as Running
+        state "stop hopper and agitator" as Wait
+        Running --> Wait : ball\lin chute BL15
+        Wait --> Running : no ball\nin chute\nAND\nno ball\nat top BC15
+    }
+ 
+@enduml
+~~~
