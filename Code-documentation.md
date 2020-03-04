@@ -1,5 +1,12 @@
 Plant UML
 
+Formatting options
+~~~
+skinparam monochrome true
+skinparam classAttributeIconSize 0
+skinparam handwritten true
+~~~
+
 Static class diagram
 ~~~
 @startuml
