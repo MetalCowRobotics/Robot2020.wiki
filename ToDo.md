@@ -58,7 +58,7 @@
  
 # document new features of robot - see wiki page (code documentation)
  
-# document code - see wiki page
+# document code - [see wiki page](https://github.com/MetalCowRobotics/Robot2020/wiki/Code-documentation)
  
 # document electrical
  
