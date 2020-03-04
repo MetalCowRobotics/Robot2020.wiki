@@ -56,7 +56,7 @@
 - *parallel* rotate turret to shoot from back
 - shoot balls we gathered
  
-# document new features of robot - see wiki page (code documentation)
+# document new features of robot - [see wiki page](https://github.com/MetalCowRobotics/Robot2020/wiki/Documentation-for-book)
  
 # document code - [see wiki page](https://github.com/MetalCowRobotics/Robot2020/wiki/Code-documentation)
  
