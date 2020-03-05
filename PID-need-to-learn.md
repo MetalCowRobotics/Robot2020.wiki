@@ -56,16 +56,3 @@ Parameters:
 # what are pid slots?
 
 # PID.setAbsoluteTolerance(0.01)
-
-# string pot
-~~~
-armAngleSensor = new AnalogPotentiometer(RobotMap.ClawArmAngleSensor,270);
-~~~
-
-(https://www.programcreek.com/java-api-examples/?api=edu.wpi.first.wpilibj.AnalogPotentiometer)
-
-string pot
-~~~
-armAngleSensor = new AnalogPotentiometer(RobotMap.ClawArmAngleSensor,270);
-~~~
-(https://www.programcreek.com/java-api-examples/?api=edu.wpi.first.wpilibj.AnalogPotentiometer)
