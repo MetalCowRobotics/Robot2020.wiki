@@ -92,6 +92,7 @@ package "lib14" {
     +static double round(double number, int precision)
     +static double absMax(double input, double maxValue)
     +static double absMin(double input, double minValue)
++static double map(double in, double in_min, double in_max, double out_min, double out_max)
   } 
   implements(ParallelCommands, MCRCommand)
   implements(SequentialCommands, MCRCommand)
