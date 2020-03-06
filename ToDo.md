@@ -24,27 +24,31 @@
 - update shoot when ready to only look for atSpeed() - test this to make sure it works properly
  
 # Hood
-- make sure the hood adjustment works when not in "prepare to shoot"
-- figure out when to reset the adjustments
+- [x] make sure the hood adjustment works when not in "prepare to shoot"
+- [ ] figure out when to reset the adjustments
+- [ ] tune calculations
  
-# Add String POT and incorporate it into the code
+# Add String POT 
+- [x] incorporate it into the code
  
 # Dashboard
 *these are constants to be added (negative would subtract) from the presets if the balls or vision is behaving differently*
-- hood adjustment in tic and incorporate into code
-- turret adjustment and incorporate into code add to yaw for targeting
-- speed adjustment add to speed used to determine correction
+- [x] hood adjustment in tic and incorporate into code
+- [x] turret adjustment and incorporate into code add to yaw for targeting
+- [x] speed adjustment add to speed used to determine correction
+
 *these should be added to a single put method in robotdashboard and called from robot init*
 *three get methods should be added to robotdashboard and each system should call it to get their adjustment*
 ## turret start position
 - add the position that we started the turret at so code can adjust the code for the soft limits
  
 # Autonomous
-- get shootBall working
-- determine how to detect that a ball was shot
-- get shoot and go working (first iteration should be shoot from the forward position and drive off backwards **we need this ASAP**)
-- add turn turret command
-- curvature drive
+- [x] get shootBall working
+- [ ] determine how to detect that a ball was shot
+- [ ] get shoot and go working (first iteration should be shoot from the forward position and drive off backwards **we need this ASAP**)
+- [x] add turn turret command
+- [ ] test turn turret
+- [ ] curvature drive
  
 ### Autonomous iterations
 1. shoot and go shoot forward three times and then drive backwards (if we cannot tell when balls are shot just add a timer to shootball and run for x seconds and then stopShooter)
