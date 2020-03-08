@@ -63,6 +63,7 @@ package "commands" {
 package "lib14" {
   class XboxControllerMetalCow -() XboxController
   class MCR_SRX -() SpeedController
+  class MCR_SPX -() SpeedController
   class FC_JE_0149Encoder
   class LightBar
   class LightRing
@@ -72,7 +73,7 @@ package "lib14" {
   }
   class ParallelCommands
   class SequentialCommands
-  class TimedCommands
+  class TimedCommandSet
   class CommandPause
   class PIDController {
     +PIDController(double setPoint, double kP, double kI, double kD)
