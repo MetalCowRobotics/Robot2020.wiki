@@ -11,6 +11,7 @@ Static class diagram
 ~~~
 @startuml
 ' add a comment
+skinparam monochrome true
 left to right direction
 skinparam shadowing false
 skinparam class {
@@ -92,7 +93,8 @@ package "lib14" {
     +static double round(double number, int precision)
     +static double absMax(double input, double maxValue)
     +static double absMin(double input, double minValue)
-+static double map(double in, double in_min, double in_max, double out_min, double out_max)
+    +static double map(double in, double in_min, double in_max, double out_min, double out_max)
+    +static double limit(double input, double lowerBound, double upperBound)
   } 
   implements(ParallelCommands, MCRCommand)
   implements(SequentialCommands, MCRCommand)
@@ -120,6 +122,7 @@ Teleop class structure
 ~~~
 @startuml
 skinparam shadowing false
+skinparam monochrome true
 hide empty members
 title
  <b>MetalCow Robotics</b> 2020 robot code 
@@ -182,6 +185,7 @@ call(Shooter, Vision)
 Autonomous class structure
 ~~~
 @startuml
+skinparam monochrome true
 skinparam shadowing false
 hide empty members
 title
@@ -191,6 +195,7 @@ title
 end title
 
 !define call(a,b) a --> b
+!define call2(a,b) a ---> b
 !define implements(a,b) b <|.. a : implements
 !define uses(a,b) a ..> b : uses
 !define extends(a,b) b <|-- a : extends
@@ -208,6 +213,7 @@ interface MCRCommand {
   +void run()
   +boolean isFInished()
 }
+
 MCRCommand ()- ShootAndGather
 ShootAndGo -() MCRCommand
 }
@@ -215,26 +221,42 @@ class DriveTrain << Singleton >>
 class Shooter << Singleton >>
 class Intake << Singleton >>
 
-  abstract class TimedCommand 
-  class DriveStraightInches -() MCRCommand
-  extends(DriveStraightInches, TimedCommand)
+  class MCRCommand ()- DriveInches
   class TurnDegrees -() MCRCommand
   class IntakeDeployRun -() MCRCommand
-  class ShootBall -() MCRCommand
+  class MCRCommand ()- ShootBall
+  
+  class spacer
+  hide spacer
 
 call(Robot, ShootAndGo) 
 call(ShootAndGo, ShootBall )
-call(ShootAndGo, DriveStraightInches)
+call(ShootAndGo, DriveInches)
 call(ShootAndGo, IntakeDeployRun)
 call(Robot, ShootAndGather)
 call(ShootAndGather, ShootBall )
-call(ShootAndGather, DriveStraightInches)
+call(ShootAndGather, DriveInches)
 call(ShootAndGather, TurnDegrees)
 call(ShootAndGather, IntakeDeployRun)
-call(DriveStraightInches, DriveTrain)
+call(DriveInches, DriveTrain)
 call(TurnDegrees, DriveTrain)
 call(ShootBall, Shooter)
 call(IntakeDeployRun, Intake)
+
+class TimedCommandSet
+class SequentialCommands
+class ParallelCommands
+class CommandPause
+
+'formatting
+DriveInches -[hidden]> TurnDegrees
+TurnDegrees -[hidden]>spacer
+spacer-[hidden]>ShootBall
+ShootBall -[hidden]> IntakeDeployRun
+DriveTrain --[hidden]> TimedCommandSet
+TimedCommandSet -[hidden]>SequentialCommands
+SequentialCommands-[hidden]>ParallelCommands
+ParallelCommands-[hidden]>CommandPause
 @enduml
 ~~~
 State machine
