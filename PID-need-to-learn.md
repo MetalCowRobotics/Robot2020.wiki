@@ -1,3 +1,5 @@
+https://www.google.com/url?sa=t&source=web&rct=j&url=https://m.youtube.com/watch%3Fv%3Dfusr9eTceEo&ved=2ahUKEwj4_tyxv6XoAhWPaM0KHdKXAFUQwqsBMAB6BAgIEAQ&usg=AOvVaw3_nAT9ftLQPKKDm-LVOb68
+
 (https://blog.wesleyac.com/posts/intro-to-control-part-zero-whats-this)
 
 # PID gains
